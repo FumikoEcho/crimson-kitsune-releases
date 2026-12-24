@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2
+- **Copy OBS link** right under the stream preview in the Stream tab: stream the exact preview picture from OBS
+  as a Browser Source (1920×1080). OBS follows the app's theme, background and character as they change.
+- Shows how many OBS pages are connected.
+
 ## 1.2.1
 - The installer shows the license and asks you to accept it.
 - New **Give credit** box in the Stream tab: copy the credit line for your video or stream description.
