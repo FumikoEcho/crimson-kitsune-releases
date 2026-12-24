@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0
+- **Christmas scenes:** Christmas Eve (snowy village, beat-chasing lights, a sleigh across the moon) and Christmas Morning
+  (tree, fireplace, snow outside the window). They join the rotation from December 1 to January 6.
+- **Smoother mixing once every song has played:** a song too far apart in tempo gets a Sped up or Slowed sound so the
+  AI DJ can beatmatch it instead of just fading.
+
 ## 1.4.0
 - **New scenes:** Aurora Peaks, Rainy Neon Alley and Arcade Galaxy.
 - **AI paints new backgrounds by itself** every few hours if you turn it on (needs your OpenAI key; it only removes pictures it made).
