@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+- **New scenes:** Aurora Peaks, Rainy Neon Alley and Arcade Galaxy.
+- **AI paints new backgrounds by itself** every few hours if you turn it on (needs your OpenAI key; it only removes pictures it made).
+- **AI DJ makes up its own titles** for the stream picture while it mixes, if you turn it on.
+- **Date and time** under the set clock, in your PC's time zone.
+- **Fixed:** "Building waveform..." getting stuck on long streams; waveforms now rebuild themselves.
+- **Fixed:** fresh-version rounds keep tempos closer, and the OBS link now shows the date/time and the short-break card.
+
 ## 1.3.0
 - **On-time endings:** when the set time is up, the AI DJ fades out on the next phrase instead of playing the rest of the song.
 - **Short breaks:** after a set it can take a 5, 10 or 15-minute break. Viewers see a "Short break, back in 4:59" countdown
