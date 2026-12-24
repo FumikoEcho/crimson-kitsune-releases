@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Free to download and use &nbsp;·&nbsp; Not open source: see <a href="#license">License</a>
+  Free to download and use &nbsp;·&nbsp; <a href="#credit-required">Credit required</a> when you publish &nbsp;·&nbsp; Not open source: see <a href="#license">License</a>
 </p>
 
 ![The studio: two decks with Nightcore on, the mixer, waveforms, the library and the AI DJ panel](docs/images/studio.png)
@@ -94,7 +94,7 @@ including the AI DJ and its listening, runs on your PC for free.
 ## FAQ
 
 **Is it free?** Yes. Crimson Kitsune DJ Studio is free to download and use, including for streams and live
-shows.
+shows. Just [credit it](#credit-required) when you publish.
 
 **Can I use the code, or make my own version?** No. The app is not open source. Copying, changing,
 repackaging or re-uploading it isn't allowed. See the [License](#license).
@@ -110,6 +110,18 @@ Browser Source instead.
 
 **Something's broken. What do I do?** [Open an issue](../../issues/new/choose) and pick "Bug report".
 
+## Credit required
+
+The app is free, and there's one thing it asks in return. **When you post a stream, video or recording made
+with Crimson Kitsune DJ Studio, put this line in its description.** If there's no description, put it in your
+channel or profile bio:
+
+```
+Mixed with Crimson Kitsune DJ Studio by FumikoEcho: https://github.com/FumikoEcho/crimson-kitsune-releases
+```
+
+The **Stream** tab in the app has a **Copy** button for it. Practising at home needs no credit.
+
 ## License
 
 **Copyright © 2026 FumikoEcho. All rights reserved.**
@@ -118,6 +130,7 @@ Crimson Kitsune DJ Studio is **free to download and use**, but it is **proprieta
 
 - ✅ You may download it from this page, install it, and use it for personal or commercial DJing, recordings and
   streams. You may share the link to this page.
+- 📣 When you publish anything made with it, you must [credit it](#credit-required) in the description or bio.
 - ❌ You may not copy, modify, decompile, reverse engineer, repackage, re-upload, sell or redistribute the app or
   any part of it. You may not reuse its code, artwork, logo, characters or name, or use any of it to train AI.
 
