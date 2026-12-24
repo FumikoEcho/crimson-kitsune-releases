@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+- The installer shows the license and asks you to accept it.
+- New **Give credit** box in the Stream tab: copy the credit line for your video or stream description.
+- The license notes the ProtectMyWork registration.
+
 ## 1.2.0
 - **Vibes:** Nightcore, Sped up, Hyper, Nightcore (same tempo), Chipmunk, Deep voice, Slowed + reverb, Daycore
   and Vaporwave, per deck or as the AI DJ's style for a whole set. BPM, key and Sync follow the vibe.

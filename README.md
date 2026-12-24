@@ -125,6 +125,7 @@ The **Stream** tab in the app has a **Copy** button for it. Practising at home n
 ## License
 
 **Copyright © 2026 FumikoEcho. All rights reserved.**
+Registered with [ProtectMyWork.com](https://www.protectmywork.com), reference **19996241226S018**.
 
 Crimson Kitsune DJ Studio is **free to download and use**, but it is **proprietary software, not open source**.
 
