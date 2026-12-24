@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0
+- **On-time endings:** when the set time is up, the AI DJ fades out on the next phrase instead of playing the rest of the song.
+- **Short breaks:** after a set it can take a 5, 10 or 15-minute break. Viewers see a "Short break, back in 4:59" countdown
+  on the stream (and the OBS link), the VRChat chatbox says so too, and a new set starts by itself.
+- **Takes over when you're away:** if music is playing (or you're live) and nobody touches the app for a few minutes, the AI DJ
+  keeps the music going. It also steps in when a song is about to end with nothing lined up.
+- **Instruments:** the AI DJ plays drum fills, extra hats and claps, and chord stabs in the song's key, in time with the music.
+- **Fresh versions:** once every song has been played, each new round gets its own sound (Nightcore, Slowed + reverb, Sped up, ...).
+- New options in the AI DJ tab: After (stop or break), Away (when to take over), Instruments and Fresh versions.
+
 ## 1.2.2
 - **Copy OBS link** right under the stream preview in the Stream tab: stream the exact preview picture from OBS
   as a Browser Source (1920×1080). OBS follows the app's theme, background and character as they change.
