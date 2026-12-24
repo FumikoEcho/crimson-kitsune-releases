@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Crimson Kitsune DJ Studio doesn't work right.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please **never paste API keys or stream keys** here.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the top left of the app, or in Settings → Updates.
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Decks / mixer / FX
+        - AI DJ / auto-mix
+        - Vibes (nightcore etc.)
+        - Library / analysis
+        - Streaming (YouTube / Twitch)
+        - OBS overlay
+        - Instruments / mic / pads
+        - Recordings
+        - AI co-pilot / AI art
+        - Updates / installer
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and graphics card
+      placeholder: "Windows 11, RTX 4050 Laptop"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag screenshots here. Blur any keys or private info.
