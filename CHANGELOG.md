@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.6.0
+- **Suno songs:** sign in with your own Suno account (Settings → Suno) to see your Suno songs, add them to your library,
+  and make new ones from the new Suno tab. Downloads that need a download credit always ask you first.
+- **AI DJ makes its own songs** (off unless you turn it on): when it runs out of fresh music it asks Suno for 2 new songs
+  that match the tempo and key it's playing, sung in the voices you tick (it takes turns). There's a daily limit.
+- **App colour themes** (Settings → Look): Crimson Kitsune, Spirit Blue, Jade Forest, Violet Night, Fox Fire,
+  Sakura Bloom and Midnight Steel.
+- **New stream scenes:** Deep Sea Glow, Firefly Forest, Sky Islands and Ember Volcano. The scene picker is easier to browse.
+- **Date and time** in the top bar, in your PC's time zone. The output device picker moved to Settings → Audio.
+- **Easter eggs** to find, with an on/off switch in Settings → Learning.
+- **Notice what's happening on this PC** (off unless you turn it on): tips when VRChat, OBS or Discord opens, and a
+  welcome back after a break. It only checks a short list of apps, and nothing leaves your PC.
+
 ## 1.5.0
 - **Christmas scenes:** Christmas Eve (snowy village, beat-chasing lights, a sleigh across the moon) and Christmas Morning
   (tree, fireplace, snow outside the window). They join the rotation from December 1 to January 6.
