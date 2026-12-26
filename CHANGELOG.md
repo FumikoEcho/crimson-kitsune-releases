@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.7.0
+- **Song requests from chat** (off unless you turn it on): viewers type `!sr song name` in Twitch or YouTube chat, the song
+  plays next, and the stream shows who asked. Set it up in Settings → Requests. Works with Restream.
+- **History tab:** your sets with songs and times, most played songs, hours played, and one-click YouTube chapters.
+- **Smart crates** in the Library: Fresh, Favourites, Suno songs, Chill, Peak time and Fits the key. The AI DJ can play
+  from one crate.
+- **Your artist name** on your own songs (Settings → Library). Your music files are never changed.
+
 ## 1.6.0
 - **Suno songs:** sign in with your own Suno account (Settings → Suno) to see your Suno songs, add them to your library,
   and make new ones from the new Suno tab. Downloads that need a download credit always ask you first.
