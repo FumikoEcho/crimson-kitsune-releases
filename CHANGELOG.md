@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.0
+- **Fixed: black screen after many hours.** Recordings are now written to disk as you play instead of being kept in memory.
+  A recording cut off by a crash or power cut shows up in Recordings the next time you open the app.
+- If the app's page crashes it reloads by itself, and the AI DJ goes back on air with your queue. Stream scenes draw
+  themselves again after the graphics driver resets.
+- **Your stream in its own window:** press Pop out under the preview in the Stream tab. Good for a second monitor or
+  sharing on Discord.
+- **New stream scenes:** Night Train, Bamboo Moon, Maple Lake, Crystal Cavern, Ringed Planet and New Year Fireworks
+  (December 27 to January 6).
+
 ## 1.7.0
 - **Song requests from chat** (off unless you turn it on): viewers type `!sr song name` in Twitch or YouTube chat, the song
   plays next, and the stream shows who asked. Set it up in Settings → Requests. Works with Restream.
